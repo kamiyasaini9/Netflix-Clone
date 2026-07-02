@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Streaming Entertainment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">NETFLIX</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#tvshows" class="nav-link">TV Shows</a></li>
+                <li><a href="#movies" class="nav-link">Movies</a></li>
+                <li><a href="#new" class="nav-link">New & Popular</a></li>
+                <li><a href="#mylist" class="nav-link">My List</a></li>
+            </ul>
+            <div class="nav-right">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="profile-btn">👤</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero" id="home">
+        <div class="hero-background" style="background-image: url('https://picsum.photos/1400/600?random=hero');">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Your Next Favorite</h1>
+            <p class="hero-description">Stream thousands of shows, movies, and documentaries from around the world.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">▶ Play</button>
+                <button class="btn btn-secondary">ℹ More Info</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Content Carousel -->
+    <section class="content-section" id="featured">
+        <h2 class="section-title">Trending Now</h2>
+        <div class="carousel">
+            <button class="carousel-btn carousel-btn-prev">❮</button>
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-item">
+                        <div class="content-card">
+                            <div class="card-image"
+                                style="background-image: url('https://picsum.photos/300/200?random=carousel1');">
+                                <span class="card-badge">Trending</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Adventure Quest</h3>
+                                <p>2023 • Action</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="content-card">
+                            <div class="card-image"
+                                style="background-image: url('https://picsum.photos/300/200?random=carousel2');">
+                                <span class="card-badge">New</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Mystery Manor</h3>
+                                <p>2024 • Drama</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="content-card">
+                            <div class="card-image"
+                                style="background-image: url('https://picsum.photos/300/200?random=carousel3');">
+                                <span class="card-badge">Popular</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Future Worlds</h3>
+                                <p>2023 • Sci-Fi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="content-card">
+                            <div class="card-image"
+                                style="background-image: url('https://picsum.photos/300/200?random=carousel4');">
+                                <span class="card-badge">Top 10</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Love in Paris</h3>
+                                <p>2024 • Romance</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="content-card">
+                            <div class="card-image"
+                                style="background-image: url('https://picsum.photos/300/200?random=carousel5');">
+                                <span class="card-badge">Trending</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Space Odyssey</h3>
+                                <p>2023 • Documentary</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="content-card">
+                            <div class="card-image"
+                                style="background-image: url('https://picsum.photos/300/200?random=carousel6');">
+                                <span class="card-badge">New</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Jungle Chronicles</h3>
+                                <p>2024 • Adventure</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn carousel-btn-next">❯</button>
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section class="content-section" id="movies">
+        <h2 class="section-title">Popular Movies</h2>
+        <div class="content-grid">
+            <div class="grid-item" data-rating="8.5">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=movie1');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.5★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Action Packed</h3>
+                        <p>2023 • Action</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="7.8">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=movie2');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">7.8★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Heart's Journey</h3>
+                        <p>2023 • Romance</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="9.2">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=movie3');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">9.2★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Tech Titans</h3>
+                        <p>2024 • Sci-Fi</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="8.1">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=movie4');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.1★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>City Lights</h3>
+                        <p>2023 • Drama</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="7.9">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=movie5');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">7.9★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Nature's Secrets</h3>
+                        <p>2024 • Documentary</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="8.7">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=movie6');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.7★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Family Bonds</h3>
+                        <p>2023 • Comedy</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="8.3">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=movie7');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.3★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Ocean Mysteries</h3>
+                        <p>2024 • Adventure</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="7.6">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=movie8');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">7.6★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Mountain Call</h3>
+                        <p>2023 • Thriller</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TV Shows Section -->
+    <section class="content-section" id="tvshows">
+        <h2 class="section-title">TV Shows You're Following</h2>
+        <div class="content-grid">
+            <div class="grid-item" data-rating="9.0">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=show1');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">9.0★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Crown Affairs</h3>
+                        <p>Season 5 • Drama</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="8.9">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=show2');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.9★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Breaking News</h3>
+                        <p>Season 3 • Thriller</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="8.4">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=show3');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.4★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Stranger Lands</h3>
+                        <p>Season 2 • Sci-Fi</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="7.5">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=show4');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">7.5★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Coffee & Crime</h3>
+                        <p>Season 4 • Comedy</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="8.6">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=show5');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.6★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Royal Secrets</h3>
+                        <p>Season 1 • Drama</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="8.2">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=show6');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.2★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>The Investigators</h3>
+                        <p>Season 2 • Mystery</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="7.4">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=show7');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">7.4★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Island Paradise</h3>
+                        <p>Season 1 • Reality</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-item" data-rating="8.8">
+                <div class="grid-card">
+                    <div class="card-image"
+                        style="background-image: url('https://picsum.photos/300/400?random=show8');">
+                    </div>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-rating">8.8★</div>
+                    </div>
+                    <div class="card-info">
+                        <h3>City Detectives</h3>
+                        <p>Season 6 • Police</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Netflix Clone</h4>
+                <p>Educational UI Recreation</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#tvshows">TV Shows</a></li>
+                    <li><a href="#movies">Movies</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Privacy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">📘 Facebook</a>
+                    <a href="#">🐦 Twitter</a>
+                    <a href="#">📷 Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Netflix Clone - UI Recreation for Educational Purposes</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
